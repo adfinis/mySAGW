@@ -39,8 +39,12 @@ export default class BaseAbility extends Ability {
   canEditIdentity(identity) {
     if (this.isStaffOrAdmin) {
       return true;
-    } else if (this.model.isOrganisation) {
-      return this.model.members.some(
+    }
+    if (!identity) {
+      return false;
+    }
+    if (identity.isOrganisation) {
+      return identity.members.some(
         (member) =>
           member.authorized &&
           !member.isInactive &&
