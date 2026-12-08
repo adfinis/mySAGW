@@ -1,5 +1,5 @@
 ---
-x-version: 0.12.1
+x-version: 0.12.2
 
 services:
   db:
@@ -64,7 +64,7 @@ services:
     command: start
 
   ember:
-    image: ghcr.io/adfinis/mysagw/ember:0.5.10
+    image: ghcr.io/adfinis/mysagw/ember:0.5.11
 
   minio:
     image: ghcr.io/adfinis/mysagw/minion:last
